@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.swell.store/setting.json",
   "label": "Google Analytics 4",
-  "description": "Send purchases, refunds and sign-ups to Google Analytics 4 from the server with the Measurement Protocol, so they are recorded even when ad blockers or closed tabs stop browser tracking",
+  "description": "Purchases, refunds and sign-ups are sent to GA4 from the server, so ad blockers and closed tabs don't stop them",
   "actions": [
     {
       "id": "validate_event",
@@ -32,7 +32,6 @@
       "label": "Enable Integration",
       "type": "boolean",
       "ui": "toggle",
-      "description": "Send events to GA4 as orders and accounts change",
       "default": false
     },
     {
@@ -60,7 +59,7 @@
           "label": "Send refunds",
           "type": "boolean",
           "ui": "toggle",
-          "description": "Send a refund event with the refunded amount when an order is refunded, fully or partly",
+          "description": "Includes partial refunds",
           "default": true
         },
         {
@@ -76,7 +75,7 @@
           "label": "Send sign-ups",
           "type": "boolean",
           "ui": "toggle",
-          "description": "Send a sign_up event when a customer account is created",
+          "description": "Sent as sign_up when a customer account is created",
           "default": true
         }
       ]
